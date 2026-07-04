@@ -4,11 +4,11 @@ import java.util.Scanner; // User input
 /*
 START
 READ N
-IF(i % 2 == 0)
-  PRINT "EVEN"
-ELSE
- PRINT ODD
-
+FOR i = 1 TO N
+    IF i MOD 2 equals 0 THEN
+        PRINT i
+    END IF
+END FOR
 END */
 
 public class PrintEvenNumbers {

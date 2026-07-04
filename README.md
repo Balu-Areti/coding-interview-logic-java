@@ -13,12 +13,12 @@ A comprehensive collection of coding interview problems focused purely on **Loop
 ## 🟢 Level 1: Basic Number Loop Problems
 - [x] Print numbers from 1 to N
 - [x] Print numbers from N to 1
-- [ ] Print all even numbers between 1 and N
-- [ ] Print all odd numbers between 1 and N
-- [ ] Print the multiplication table of a given number
-- [ ] Find the sum of first N natural numbers
-- [ ] Find the sum of even numbers between 1 and N
-- [ ] Find the sum of odd numbers between 1 and N
+- [x] Print all EVEN numbers between 1 and N
+- [X] Print all odd numbers between 1 and N
+- [x] Print the multiplication table of a given number
+- [x] Find the sum of first N natural numbers
+- [x] Find the sum of even numbers between 1 and N
+- [x] Find the sum of odd numbers between 1 and N
 - [ ] Count the number of digits in a number
 - [ ] Print each digit of a number
 
